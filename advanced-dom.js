@@ -95,6 +95,7 @@ console.log(aboutUsLink.getAttribute("href"));
 
 // Data Attributes
 console.log(logoImg.dataset.theme);
+logoImg.dataset.theme = "dark";
 
 // Working with Classes
 logoImg.classList.add("h", "z");
